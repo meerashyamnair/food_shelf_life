@@ -1,0 +1,40 @@
+{
+    "metrics": {
+        "Linear Regression (Baseline)": {
+            "MAE": 7.9289,
+            "RMSE": 16.3867,
+            "R2_Score": 0.9706,
+            "CV_R2_Mean": 0.9736
+        },
+        "Random Forest Regressor": {
+            "MAE": 2.823,
+            "RMSE": 6.4333,
+            "R2_Score": 0.9955,
+            "CV_R2_Mean": 0.993
+        },
+        "XGBoost Regressor (Primary)": {
+            "MAE": 2.282,
+            "RMSE": 4.5979,
+            "R2_Score": 0.9977,
+            "CV_R2_Mean": 0.994
+        }
+    },
+    "ablation": {
+        "No Temperature Features": {
+            "MAE": 2.6765,
+            "R2": 0.9969,
+            "R2_Drop": 0.0007
+        },
+        "No Biological/pH Features": {
+            "MAE": 2.1591,
+            "R2": 0.9976,
+            "R2_Drop": 0.0001
+        },
+        "No Packaging Features": {
+            "MAE": 2.3422,
+            "R2": 0.9976,
+            "R2_Drop": 0.0001
+        }
+    },
+    "best_model": "XGBoost Regressor (Primary)"
+}
